@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "968409208507",
+    "firebase_url": "https://neoguardian-dee0c-default-rtdb.firebaseio.com",
+    "project_id": "neoguardian-dee0c",
+    "storage_bucket": "neoguardian-dee0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968409208507:android:88f9509a73b5aa31f6fb9e",
+        "android_client_info": {
+          "package_name": "com.example.neoguardian_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWRyQRS9hYPDw28moY1zPLWBJRuli_3Zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
